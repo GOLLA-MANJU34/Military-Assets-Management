@@ -1,0 +1,26 @@
+.purchase {
+  padding: 20px;
+}
+
+form {
+  display: flex;
+
+  gap: 10px;
+}
+
+input,
+select {
+  padding: 8px;
+}
+
+button {
+  background: #16a34a;
+
+  color: white;
+
+  border: none;
+
+  padding: 8px 12px;
+
+  cursor: pointer;
+}

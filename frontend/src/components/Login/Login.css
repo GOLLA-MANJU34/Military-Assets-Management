@@ -1,0 +1,57 @@
+.login-container {
+  height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  background: #0f172a;
+}
+
+.login-form {
+  background: white;
+
+  padding: 30px;
+
+  width: 300px;
+
+  border-radius: 8px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 10px;
+}
+
+.login-form h2 {
+  text-align: center;
+}
+
+.login-form input {
+  padding: 8px;
+
+  border: 1px solid gray;
+
+  border-radius: 4px;
+}
+
+.login-form button {
+  background: #1e40af;
+
+  color: white;
+
+  padding: 10px;
+
+  border: none;
+
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+
+  text-align: center;
+}

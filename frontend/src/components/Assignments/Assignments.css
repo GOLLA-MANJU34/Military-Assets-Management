@@ -1,0 +1,21 @@
+.assignment {
+  padding: 20px;
+}
+
+form {
+  display: flex;
+
+  gap: 10px;
+}
+
+button {
+  background: #9333ea;
+
+  color: white;
+
+  padding: 8px 12px;
+
+  border: none;
+
+  cursor: pointer;
+}
